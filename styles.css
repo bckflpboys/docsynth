@@ -1,0 +1,44 @@
+:root {
+  --primary: #1b4332;
+  --secondary: #40916c;
+  --accent: #d8f3dc;
+  --bg: #f8fcf8;
+  --text: #081c15;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  margin: 0;
+  padding: 0;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 80px;
+}
+
+.logo { font-weight: 600; font-size: 24px; color: var(--primary); }
+
+.hero {
+  padding: 120px 80px;
+  text-align: center;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: var(--secondary);
+  transform: translateY(-2px);
+}
